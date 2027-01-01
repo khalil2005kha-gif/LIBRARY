@@ -1,0 +1,4 @@
+# Protect sensitive environment and configuration files from direct web access
+<FilesMatch "^\.env(\..*)?$">
+    Require all denied
+</FilesMatch>
